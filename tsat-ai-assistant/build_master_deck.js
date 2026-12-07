@@ -61,7 +61,7 @@ s.addText("TSAT COMMUNICATIONS LTD", { x: 1.62, y: 0.78, w: 9, h: 0.3, fontSize:
 s.addText("A proposal by Alpha Tek Ltd & Triceps Tech Ltd  ·  December 2026", { x: 1.62, y: 1.08, w: 10, h: 0.3, fontSize: 11, color: "9FC9CF", fontFace: "Calibri", isTextBox: true });
 s.addText("Selling the Sky Phone\n— the system & the strategy", { placeholder: "title" });
 s.addText("An AI sales, social and reporting assistant for TSAT — plus a market strategy revised after in-depth research into why the Sky Phone isn't selling.", { placeholder: "body" });
-const kc = [["$23,400", "all-in pilot"], ["~2,760", "activations, year 1"], ["~₦81M", "recurring run-rate"]];
+const kc = [["$18,900", "all-in pilot · under ₦30M"], ["~2,760", "activations, year 1"], ["~₦81M", "recurring run-rate"]];
 let kx = 0.8;
 kc.forEach((k) => {
   s.addShape(pres.ShapeType.roundRect, { x: kx, y: 5.95, w: 3.7, h: 1.0, rectRadius: 0.12, fill: { color: "0F4A54" }, line: { color: "15707F", width: 1 } });
@@ -214,6 +214,7 @@ s.addText("Every post goes to your Comms Manager first. It must be approved at l
 card(s, 6.76, 4.35, 5.97, 2.05, AMBERSOFT);
 s.addText("Brand-safe by design", { x: 7.06, y: 4.57, w: 5.4, h: 0.45, fontSize: 16, bold: true, color: "9A5E12", fontFace: "Cambria", isTextBox: true });
 s.addText("Trends with flagged words or unsafe images are filtered out automatically — before anyone even sees them. No political, religious, or controversial trends, ever.", { x: 7.06, y: 5.1, w: 5.4, h: 1.2, fontSize: 12.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("Optional add-on — not in the under-₦30M core pilot; adds ~$4,500. Can start in Phase 2 whenever TSAT is ready.", { x: 0.6, y: 6.55, w: 12.13, h: 0.35, align: "center", fontSize: 11, italic: true, color: FAINT, fontFace: "Calibri", isTextBox: true });
 
 // ===== 9. WHAT THE APP DELIVERS IN THE PIVOT =====
 s = pres.addSlide({ masterName: "CONTENT" });
@@ -252,14 +253,14 @@ kpis.forEach((k, i) => {
 // ===== 11. SCOPE =====
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("What the pilot includes", { placeholder: "title" });
-s.addText("A focused build: WhatsApp sales, a Meta (Facebook & Instagram) social manager, and the executive app — live in Abuja and Kano. LinkedIn, X and wider scale come next.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
+s.addText("A focused core build — WhatsApp sales, the Visibility Assistant and the executive app, live in Abuja & Kano — kept under ₦30M. The Meta social manager and the device pivot are the next steps.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 13.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
 card(s, 0.6, 2.1, 5.97, 4.3);
 s.addText([{ text: "✓  ", options: { color: GREEN, bold: true } }, { text: "Included in the pilot", options: { color: GREEN, bold: true } }], { x: 0.9, y: 2.35, w: 5.4, h: 0.45, fontSize: 17, fontFace: "Cambria", margin: 0, isTextBox: true });
-const inc = ["WhatsApp Sales Assistant (Hausa & English)", "Social manager — Facebook & Instagram", "Scheduling, safe-trend filter & 5-hour approval gate", "DM auto-replies that route to a human agent", "Executive App — daily briefings, KPIs, Q&A", "CRM + shared data layer · NDPR review", "Live pilot across Abuja & Kano"];
+const inc = ["WhatsApp Sales Assistant (Hausa & English)", "Executive App — daily briefings, KPIs, Q&A", "Visibility Assistant — content drafting & monitoring", "CRM + shared data layer · NDPR review", "Live pilot across Abuja & Kano"];
 s.addText(inc.map((t) => ({ text: t, options: { bullet: { code: "2713", indent: 18 }, color: INK, breakLine: true, paraSpaceAfter: 9 } })), { x: 0.95, y: 2.95, w: 5.35, h: 3.3, fontSize: 13, color: INK, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
 card(s, 6.76, 2.1, 5.97, 4.3, MIST);
 s.addText([{ text: "→  ", options: { color: NAVY, bold: true } }, { text: "Next phase (separate budget)", options: { color: NAVY, bold: true } }], { x: 7.06, y: 2.35, w: 5.4, h: 0.45, fontSize: 17, fontFace: "Cambria", margin: 0, isTextBox: true });
-const def = ["LinkedIn & X social management", "Affordable-device + airtime rollout (the pivot)", "Native iOS / Android apps", "Expansion beyond the two pilot cities", "Advanced analytics / BI build-out", "Year-2+ maintenance & retraining"];
+const def = ["Meta social manager — FB & IG (optional, +$4,500)", "Scheduling, safe-trend filter & 5-hour approval gate", "LinkedIn & X social management", "Affordable-device + airtime rollout (the pivot)", "Expansion beyond the two pilot cities", "Year-2+ maintenance & retraining"];
 s.addText(def.map((t) => ({ text: t, options: { bullet: { code: "2192", indent: 18 }, color: SOFT, breakLine: true, paraSpaceAfter: 11 } })), { x: 7.11, y: 2.95, w: 5.3, h: 3.3, fontSize: 13, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
 
 // ===== 12. TIMELINE =====
@@ -283,8 +284,8 @@ phases.forEach((p, i) => {
 // ===== 13. BUDGET AT A GLANCE =====
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("The investment at a glance", { placeholder: "title" });
-s.addText("A complete, all-in figure for the pilot, including the Meta social media manager. The social module can be deferred to Phase 2 if TSAT prefers to start leaner.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
-const big = [["$16,800", "₦26.04M", "One-time build", TEAL], ["$2,100", "₦3.26M", "Year-1 running", NAVY], ["$4,500", "₦6.98M", "Professional & admin", AMBER], ["$23,400", "₦36.27M", "Grand total (all-in)", GREEN]];
+s.addText("A complete, all-in figure for the core pilot — under ₦30 million. The Meta social media manager is shown separately as an optional add-on.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
+const big = [["$12,800", "₦19.84M", "One-time build", TEAL], ["$1,600", "₦2.48M", "Year-1 running", NAVY], ["$4,500", "₦6.98M", "Professional & admin", AMBER], ["$18,900", "₦29.30M", "Grand total (all-in)", GREEN]];
 let bx = 0.6; const bw = 2.95;
 big.forEach((b, i) => {
   const emph = i === 3;
@@ -296,7 +297,7 @@ big.forEach((b, i) => {
 });
 card(s, 0.6, 4.6, 12.13, 1.85, MIST);
 s.addText("Planning assumptions", { x: 0.95, y: 4.8, w: 11, h: 0.4, fontSize: 15, bold: true, color: NAVY, fontFace: "Cambria", isTextBox: true });
-const asmp = [["Blended build rate", "$25 / hour — experienced local developer. The single biggest lever on the total."], ["Exchange rate", "₦1,550 = $1 (2026). Figures move with the rate."], ["Social manager = the increase", "The Meta module adds $4,000 build + $500/yr. Remove it and defer to Phase 2 → $18,900 all-in."]];
+const asmp = [["Blended build rate", "$25 / hour — experienced local developer. The single biggest lever on the total."], ["Exchange rate", "₦1,550 = $1 (2026). Figures move with the rate."], ["Meta social manager (optional)", "An optional add-on: +$4,000 build + $500/yr. Adding it takes the pilot to $23,400 (₦36.27M)."]];
 let mx = 0.95; const mw = 3.75;
 asmp.forEach((a) => {
   s.addText(a[0], { x: mx, y: 5.3, w: mw, h: 0.35, fontSize: 12.5, bold: true, color: INK, fontFace: "Calibri", margin: 0, isTextBox: true });
@@ -307,28 +308,28 @@ asmp.forEach((a) => {
 // ===== 14. BUILD COST DETAIL =====
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("Where the build budget goes", { placeholder: "title" });
-s.addText("One-time development — 680 hours across eight work areas, $16,800 total (includes the Meta social manager).", { x: 0.6, y: 1.32, w: 12.1, h: 0.4, fontSize: 15, color: SOFT, fontFace: "Calibri", isTextBox: true });
-const buildRows = [["Social manager (Meta: FB + IG)", 160, 4000], ["Agent API backend", 120, 3000], ["Executive App (PWA)", 110, 2750], ["WhatsApp Sales Assistant", 90, 2250], ["Visibility Assistant", 70, 1750], ["QA, NDPR & deployment", 50, 1250], ["CRM setup + data layer", 40, 1000], ["Requirements & coordination", 40, 800]];
+s.addText("One-time development — 520 hours across seven work areas, $12,800 total. (The optional Meta social manager adds a further $4,000.)", { x: 0.6, y: 1.32, w: 12.1, h: 0.4, fontSize: 14, color: SOFT, fontFace: "Calibri", isTextBox: true });
+const buildRows = [["Agent API backend", 120, 3000], ["Executive App (PWA)", 110, 2750], ["WhatsApp Sales Assistant", 90, 2250], ["Visibility Assistant", 70, 1750], ["QA, NDPR & deployment", 50, 1250], ["CRM setup + data layer", 40, 1000], ["Requirements & coordination", 40, 800]];
 s.addChart(pres.ChartType.bar, [{ name: "Cost (USD)", labels: buildRows.map((r) => r[0]), values: buildRows.map((r) => r[2]) }], {
   x: 0.6, y: 1.95, w: 6.5, h: 4.55, barDir: "bar", chartColors: [TEAL],
   showTitle: false, showLegend: false, showValue: true, dataLabelPosition: "outEnd",
   dataLabelFormatCode: '"$"#,##0', dataLabelColor: INK, dataLabelFontFace: "+mn-lt", dataLabelFontSize: 9.5,
   catAxisLabelColor: INK, catAxisLabelFontFace: "+mn-lt", catAxisLabelFontSize: 10,
-  valAxisHidden: true, valGridLine: { style: "none" }, catGridLine: { style: "none" }, valAxisMaxVal: 4700, barGapWidthPct: 40,
+  valAxisHidden: true, valGridLine: { style: "none" }, catGridLine: { style: "none" }, valAxisMaxVal: 3600, barGapWidthPct: 40,
 });
 const bt = [[th("Work area"), th("Hrs", "center"), th("USD", "right")]];
 buildRows.forEach((r, i) => bt.push([td(r[0], "left", i), td(r[1].toString(), "center", i), td("$" + r[2].toLocaleString(), "right", i)]));
-bt.push([tsub("Build subtotal"), tsub("680", "center"), tsub("$16,800", "right")]);
+bt.push([tsub("Build subtotal"), tsub("520", "center"), tsub("$12,800", "right")]);
 s.addTable(bt, { x: 7.35, y: 2.1, w: 5.38, colW: [3.28, 0.7, 1.4], rowH: 0.4, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
 
 // ===== 15. RUNNING + PROFESSIONAL + TOTAL =====
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("Running costs, professional fees & the total", { placeholder: "title" });
 s.addText("After the one-time build, modest recurring services keep it live; professional and administrative fees cover delivery, training and compliance.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
-const runRows = [["Claude AI usage (pilot scale)", 600, 930000], ["Social: moderation + Meta API", 500, 775000], ["Hosting & infrastructure", 300, 465000], ["WhatsApp Business API / BSP", 300, 465000], ["CRM subscription (year 1)", 300, 465000], ["Domain, SSL & miscellaneous", 100, 155000]];
+const runRows = [["Claude AI usage (pilot scale)", 600, 930000], ["Hosting & infrastructure", 300, 465000], ["WhatsApp Business API / BSP", 300, 465000], ["CRM subscription (year 1)", 300, 465000], ["Domain, SSL & miscellaneous", 100, 155000]];
 const rt = [[th("Year-1 running"), th("USD", "right"), th("Naira (₦)", "right")]];
 runRows.forEach((r, i) => rt.push([td(r[0], "left", i), td("$" + r[1].toLocaleString(), "right", i), td("₦" + r[2].toLocaleString(), "right", i)]));
-rt.push([tsub("Running subtotal"), tsub("$2,100", "right"), tsub("₦3,255,000", "right")]);
+rt.push([tsub("Running subtotal"), tsub("$1,600", "right"), tsub("₦2,480,000", "right")]);
 s.addTable(rt, { x: 0.6, y: 2.2, w: 5.9, colW: [3.3, 1.2, 1.4], rowH: 0.4, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
 const proRows = [["Project management & professional services", 1800, 2790000], ["Market research & strategy findings", 1000, 1550000], ["Staff training & handover", 800, 1240000], ["Legal, NDPR compliance & documentation", 500, 775000], ["Administrative & contingency", 400, 620000]];
 const pt = [[th("Professional & admin fees"), th("USD", "right"), th("Naira (₦)", "right")]];
@@ -336,9 +337,9 @@ proRows.forEach((r, i) => pt.push([td(r[0], "left", i), td("$" + r[1].toLocaleSt
 pt.push([tsub("Professional subtotal"), tsub("$4,500", "right"), tsub("₦6,975,000", "right")]);
 s.addTable(pt, { x: 6.75, y: 2.2, w: 5.98, colW: [3.38, 1.2, 1.4], rowH: 0.4, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
 s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.55, w: 12.13, h: 1.0, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
-s.addText([{ text: "Grand total   ", options: { fontSize: 17, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "$23,400", options: { fontSize: 24, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "   ≈ ₦36,270,000", options: { fontSize: 14, color: "BFE0E4" } }], { x: 0.95, y: 5.55, w: 8.0, h: 1.0, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText([{ text: "Grand total   ", options: { fontSize: 17, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "$18,900", options: { fontSize: 24, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "   ≈ ₦29,295,000", options: { fontSize: 14, color: "BFE0E4" } }], { x: 0.95, y: 5.55, w: 8.0, h: 1.0, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
 s.addShape(pres.ShapeType.roundRect, { x: 8.7, y: 5.78, w: 3.8, h: 0.55, rectRadius: 0.1, fill: { color: "0F4A54" }, line: { type: "none" } });
-s.addText([{ text: "Without social manager → ", options: { color: "BFE0E4" } }, { text: "$18,900", options: { color: "FFFFFF", bold: true } }], { x: 8.7, y: 5.78, w: 3.8, h: 0.55, align: "center", valign: "middle", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText([{ text: "+ Meta social manager → ", options: { color: "BFE0E4" } }, { text: "$23,400", options: { color: "FFFFFF", bold: true } }], { x: 8.7, y: 5.78, w: 3.8, h: 0.55, align: "center", valign: "middle", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
 
 // ===== 16. THE SALES COUNT & PROFIT =====
 s = pres.addSlide({ masterName: "CONTENT" });
@@ -362,11 +363,50 @@ s.addText("+ B2B wildcard: one security / oil / fleet contract (e.g. 500 units) 
 s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.6, w: 12.13, h: 0.9, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
 s.addText([{ text: "Why the pivot wins on profit:  ", options: { bold: true, color: "FFFFFF" } }, { text: "year-1 gross looks similar, but premium profit is one-off and the market is shrinking — the pivot's airtime profit recurs and compounds, so year 2 starts from a paying base, not zero.", options: { color: "DFF1F3" } }], { x: 0.95, y: 5.6, w: 11.4, h: 0.9, valign: "middle", align: "left", fontSize: 12, fontFace: "Calibri", margin: 0, isTextBox: true });
 
+// ===== 16B. TWO PATHS FORWARD =====
+s = pres.addSlide({ masterName: "CONTENT" });
+s.addText("Two paths forward — and why we recommend one", { placeholder: "title" });
+s.addText("The premium-phone plan was a sound starting assumption. The research simply showed the market has moved under it. Here are both paths, honestly.", { x: 0.6, y: 1.3, w: 12.1, h: 0.5, fontSize: 14, color: SOFT, fontFace: "Calibri", isTextBox: true });
+
+// Path A (initial assumption)
+card(s, 0.6, 1.95, 5.97, 4.05, CRITSOFT);
+s.addText("PATH A — the initial plan", { x: 0.9, y: 2.15, w: 5.4, h: 0.3, fontSize: 11, bold: true, color: CRIT, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
+s.addText("Keep selling the premium phone", { x: 0.9, y: 2.45, w: 5.4, h: 0.4, fontSize: 16, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
+s.addText("The plan: market and sell the ₦1–2M Sky Phone to consumers, with better marketing.", { x: 0.9, y: 2.9, w: 5.37, h: 0.55, fontSize: 11.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("Why, respectfully, it won't work:", { x: 0.9, y: 3.5, w: 5.37, h: 0.3, fontSize: 12, bold: true, color: CRIT, fontFace: "Calibri", isTextBox: true });
+const whyNot = [
+  "Price is the barrier, not the marketing — a ₦1–2M phone can't reach a market where most devices cost under $200.",
+  "The people who need satellite (remote) and those who can pay (urban) rarely overlap.",
+  "Satellite is becoming a built-in feature on normal phones in 2026 — the dedicated handset loses its reason to exist.",
+];
+s.addText(whyNot.map((t) => ({ text: t, options: { bullet: { code: "2022", indent: 16 }, color: SOFT, breakLine: true, paraSpaceAfter: 7 } })), { x: 0.95, y: 3.82, w: 5.3, h: 1.6, fontSize: 11, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("→  A shrinking run of one-off sales.", { x: 0.9, y: 5.55, w: 5.37, h: 0.35, fontSize: 12, bold: true, italic: true, color: CRIT, fontFace: "Calibri", margin: 0, isTextBox: true });
+
+// Path B (recommended)
+card(s, 6.76, 1.95, 5.97, 4.05, GREENSOFT);
+s.addShape(pres.ShapeType.roundRect, { x: 10.95, y: 2.12, w: 1.6, h: 0.42, rectRadius: 0.21, fill: { color: GREEN }, line: { type: "none" } });
+s.addText("RECOMMENDED", { x: 10.95, y: 2.12, w: 1.6, h: 0.42, align: "center", valign: "middle", fontSize: 10, bold: true, color: "FFFFFF", fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText("PATH B — what the research points to", { x: 7.06, y: 2.15, w: 3.8, h: 0.3, fontSize: 11, bold: true, color: GREEN, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
+s.addText("Affordable device + recurring airtime", { x: 7.06, y: 2.45, w: 5.4, h: 0.4, fontSize: 16, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
+s.addText("The plan: ride Thuraya's own Direct-to-Device; sell a cheap NTN phone + recurring airtime, with the app as the engine.", { x: 7.06, y: 2.9, w: 5.37, h: 0.55, fontSize: 11.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("How TSAT takes it:", { x: 7.06, y: 3.5, w: 5.37, h: 0.3, fontSize: 12, bold: true, color: GREEN, fontFace: "Calibri", isTextBox: true });
+const howTo = [
+  "Become the Thuraya D2D channel + airtime reseller first — lowest capital, recurring revenue.",
+  "Co-brand an affordable NTN device once the app's live data proves demand.",
+  "Target B2B / security first; the app drives demand, activation and retention.",
+];
+s.addText(howTo.map((t) => ({ text: t, options: { bullet: { code: "2713", indent: 16 }, color: SOFT, breakLine: true, paraSpaceAfter: 7 } })), { x: 7.11, y: 3.82, w: 5.3, h: 1.6, fontSize: 11, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("→  ~2,760 activations + a compounding ₦81M/yr recurring base.", { x: 7.06, y: 5.55, w: 5.37, h: 0.35, fontSize: 12, bold: true, italic: true, color: GREEN, fontFace: "Calibri", margin: 0, isTextBox: true });
+
+// honest bottom line
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 6.15, w: 12.13, h: 0.72, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
+s.addText([{ text: "The honest bottom line:  ", options: { bold: true, color: "FFFFFF" } }, { text: "Path A isn't a failure of effort — it's a good product caught by a shifting market. Path B uses the same product family and the same app, pointed where the market is heading.", options: { color: "DFF1F3" } }], { x: 0.95, y: 6.15, w: 11.4, h: 0.72, valign: "middle", align: "left", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
+
 // ===== 17. THE DECISION / CLOSE =====
 s = pres.addSlide({ masterName: "DARK" });
 s.addText("The decision", { x: 0.75, y: 0.85, w: 11.8, h: 1.0, fontSize: 38, bold: true, color: "FFFFFF", fontFace: "Cambria", isTextBox: true });
 s.addText("Five moves — lowest-risk first — inside a closing 2026–2027 window.", { x: 0.8, y: 1.8, w: 11.6, h: 0.5, fontSize: 16, color: "BFE0E4", fontFace: "Calibri", isTextBox: true });
-const ns = [["1", "Approve the budget", "$23,400 all-in pilot ($18,900 without the social manager)."], ["2", "Approve the pivot", "Affordable device + recurring airtime, B2B-first."], ["3", "Open Thuraya D2D", "Lowest-risk entry: reseller + airtime, little capital."], ["4", "Commission survey", "$4,500 — confirm willingness-to-pay & airtime price."], ["5", "Build within the window", "Before satellite-on-normal-phones commoditises."]];
+const ns = [["1", "Approve the budget", "$18,900 all-in pilot — under ₦30M (+$4,500 to add the Meta social manager)."], ["2", "Approve the pivot", "Affordable device + recurring airtime, B2B-first."], ["3", "Open Thuraya D2D", "Lowest-risk entry: reseller + airtime, little capital."], ["4", "Commission survey", "$4,500 — confirm willingness-to-pay & airtime price."], ["5", "Build within the window", "Before satellite-on-normal-phones commoditises."]];
 let nx = 0.8; const nw = 2.35;
 ns.forEach((n) => {
   s.addShape(pres.ShapeType.roundRect, { x: nx, y: 2.7, w: nw, h: 3.1, rectRadius: 0.1, fill: { color: "0F4A54" }, line: { color: "15707F", width: 1 } });
