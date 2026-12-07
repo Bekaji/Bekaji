@@ -372,64 +372,54 @@ s.addText([{ text: "+ Meta social manager → ", options: { color: "BFE0E4" } },
 
 // ===== 16. THE SALES COUNT & PROFIT =====
 s = pres.addSlide({ masterName: "CONTENT" });
-s.addText("The real sales count & profit: two futures", { placeholder: "title" });
-s.addText("Same app, same demand spend — the product is what changes. The pivot sells more and, crucially, builds recurring profit the premium phone never does.", { x: 0.6, y: 1.32, w: 12.1, h: 0.6, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
-const rows = [[th("Year 1"), th("No pivot (premium)", "right"), th("Pivot (device + airtime)", "right")]];
-const data = [["Units / activations", "~1,054", "~2,760"], ["Active subscribers (year-end)", "minimal", "~2,257"], ["Yr-1 gross profit (illustrative)", "~₦105M", "~₦98M"], ["Recurring profit run-rate (M12)", "~₦0", "~₦32M / yr"], ["Nature of profit", "one-off, shrinking", "recurring, compounding"]];
-data.forEach((r, i) => rows.push([td(r[0], "left", i), td(r[1], "right", i, SOFT), td(r[2], "right", i, GREEN)]));
-s.addTable(rows, { x: 0.6, y: 2.15, w: 8.0, colW: [3.4, 2.3, 2.3], rowH: 0.5, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
-s.addText("Illustrative: premium margin ~₦100k/unit (one-off); device ~₦30k/unit + airtime margin ~₦1,200/subscriber/mo.", { x: 0.6, y: 5.18, w: 8.0, h: 0.3, fontSize: 9.5, italic: true, color: FAINT, fontFace: "Calibri", isTextBox: true });
-card(s, 8.85, 2.15, 3.88, 2.63, MIST);
-s.addText("Pivot scenarios (activations)", { x: 9.1, y: 2.35, w: 3.4, h: 0.4, fontSize: 13.5, bold: true, color: NAVY, fontFace: "Cambria", isTextBox: true });
-const sc = [["Conservative", "~1,700"], ["Base", "~2,760"], ["Stretch", "~4,000+"]];
-let sy = 2.88;
-sc.forEach((c) => {
-  s.addText(c[0], { x: 9.1, y: sy, w: 2.2, h: 0.4, fontSize: 13, color: INK, fontFace: "Calibri", valign: "middle", margin: 0, isTextBox: true });
-  s.addText(c[1], { x: 11.0, y: sy, w: 1.5, h: 0.4, fontSize: 14, bold: true, color: TEAL_D, align: "right", fontFace: "Cambria", valign: "middle", margin: 0, isTextBox: true });
-  sy += 0.5;
-});
-s.addText("+ B2B wildcard: one security / oil / fleet contract (e.g. 500 units) can beat a quarter of consumer volume.", { x: 9.1, y: 4.3, w: 3.4, h: 0.5, fontSize: 10.5, italic: true, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
-s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.6, w: 12.13, h: 0.9, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
-s.addText([{ text: "Why the pivot wins on profit:  ", options: { bold: true, color: "FFFFFF" } }, { text: "year-1 gross looks similar, but premium profit is one-off and the market is shrinking — the pivot's airtime profit recurs and compounds, so year 2 starts from a paying base, not zero.", options: { color: "DFF1F3" } }], { x: 0.95, y: 5.6, w: 11.4, h: 0.9, valign: "middle", align: "left", fontSize: 12, fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText("The real sales count & profit: three paths", { placeholder: "title" });
+s.addText("Same app throughout — what changes is how much of the problem TSAT fixes. The app alone can't beat the structural barriers; only the full pivot compounds.", { x: 0.6, y: 1.32, w: 12.1, h: 0.55, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
+const rows = [[th("Year 1"), th("Path 1 — app only"), th("Path 2 — partial fix"), th("Path 3 — full pivot")]];
+const data3 = [
+  ["What changes", "App only; barriers uncut", "App + B2B focus, financing, distribution", "App + affordable device + airtime"],
+  ["Units / activations", "< +20% vs current", "~600–900 (B2B-led)", "~2,760"],
+  ["Recurring base (M12)", "~₦0", "modest, growing", "~₦32M / yr"],
+  ["Verdict", "Marginal", "Real, but bounded", "Transformative"],
+];
+data3.forEach((r, i) => rows.push([td(r[0], "left", i), td(r[1], "left", i, CRIT), td(r[2], "left", i, "9A5E12"), td(r[3], "left", i, GREEN)]));
+s.addTable(rows, { x: 0.6, y: 2.1, w: 12.13, colW: [2.3, 2.95, 3.55, 3.33], rowH: 0.62, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
+s.addText("Illustrative. Path 2 volumes are indicative B2B figures to confirm in the survey. 'Under 20%' is measured against TSAT's current sales — a private figure (no public Nigeria satellite-phone number exists); please confirm it internally.", { x: 0.6, y: 5.35, w: 12.13, h: 0.5, fontSize: 9.5, italic: true, color: FAINT, fontFace: "Calibri", valign: "top", isTextBox: true });
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.95, w: 12.13, h: 0.9, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
+s.addText([{ text: "Why it matters:  ", options: { bold: true, color: "FFFFFF" } }, { text: "the app alone (Path 1) lifts an unsellable product by under 20% at best; fixing the bottlenecks (Path 2) helps but stays bounded; only the full pivot (Path 3) builds recurring, compounding profit.", options: { color: "DFF1F3" } }], { x: 0.95, y: 5.95, w: 11.4, h: 0.9, valign: "middle", align: "left", fontSize: 12, fontFace: "Calibri", margin: 0, isTextBox: true });
 
-// ===== 16B. TWO PATHS FORWARD =====
+// ===== 16B. THREE PATHS FORWARD =====
 s = pres.addSlide({ masterName: "CONTENT" });
-s.addText("Two paths forward — and why we recommend one", { placeholder: "title" });
-s.addText("The premium-phone plan was a sound starting assumption. The research simply showed the market has moved under it. Here are both paths, honestly.", { x: 0.6, y: 1.3, w: 12.1, h: 0.5, fontSize: 14, color: SOFT, fontFace: "Calibri", isTextBox: true });
+s.addText("Three paths forward — and why we recommend the pivot", { placeholder: "title" });
+s.addText("Each path uses the same app. They differ only in how much of the structural problem TSAT chooses to fix.", { x: 0.6, y: 1.3, w: 12.1, h: 0.45, fontSize: 14, color: SOFT, fontFace: "Calibri", isTextBox: true });
 
-// Path A (initial assumption)
-card(s, 0.6, 1.95, 5.97, 4.05, CRITSOFT);
-s.addText("PATH A — the initial plan", { x: 0.9, y: 2.15, w: 5.4, h: 0.3, fontSize: 11, bold: true, color: CRIT, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
-s.addText("Keep selling the premium phone", { x: 0.9, y: 2.45, w: 5.4, h: 0.4, fontSize: 16, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
-s.addText("The plan: market and sell the ₦1–2M Sky Phone to consumers, with better marketing.", { x: 0.9, y: 2.9, w: 5.37, h: 0.55, fontSize: 11.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
-s.addText("Why, respectfully, it won't work:", { x: 0.9, y: 3.5, w: 5.37, h: 0.3, fontSize: 12, bold: true, color: CRIT, fontFace: "Calibri", isTextBox: true });
-const whyNot = [
-  "Price is the barrier, not the marketing — a ₦1–2M phone can't reach a market where most devices cost under $200.",
-  "The people who need satellite (remote) and those who can pay (urban) rarely overlap.",
-  "Satellite is becoming a built-in feature on normal phones in 2026 — the dedicated handset loses its reason to exist.",
+const paths = [
+  { eye: "PATH 1", title: "Just the app", plan: "Deploy the app on the current premium phone; fix nothing structural.",
+    bullets: ["Price, use-case & competition stay unfixed.", "The app captures demand that barely exists."],
+    outcome: "→ Uplift under 20% over current sales.", soft: CRITSOFT, accent: CRIT, code: "2022", rec: false },
+  { eye: "PATH 2", title: "Fix the bottlenecks", plan: "Keep the device, but fix what you can — B2B focus, financing, distribution.",
+    bullets: ["Target buyers who need it & can pay (security, oil, govt).", "Financing & bundles ease the price barrier.", "Some recurring airtime from institutions."],
+    outcome: "→ ~600–900 B2B-led sales; real, but bounded.", soft: AMBERSOFT, accent: "9A5E12", code: "2022", rec: false },
+  { eye: "PATH 3", title: "Affordable device + airtime", plan: "Ride Thuraya D2D; sell a cheap NTN phone + recurring airtime, app as engine.",
+    bullets: ["Become the D2D channel + airtime reseller first.", "Co-brand a device once demand is proven.", "The app drives activation & retention."],
+    outcome: "→ ~2,760 activations + compounding ₦81M/yr.", soft: GREENSOFT, accent: GREEN, code: "2713", rec: true },
 ];
-s.addText(whyNot.map((t) => ({ text: t, options: { bullet: { code: "2022", indent: 16 }, color: SOFT, breakLine: true, paraSpaceAfter: 7 } })), { x: 0.95, y: 3.82, w: 5.3, h: 1.6, fontSize: 11, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
-s.addText("→  A shrinking run of one-off sales.", { x: 0.9, y: 5.55, w: 5.37, h: 0.35, fontSize: 12, bold: true, italic: true, color: CRIT, fontFace: "Calibri", margin: 0, isTextBox: true });
+const pxs = [0.6, 4.57, 8.54];
+paths.forEach((p, i) => {
+  const x = pxs[i];
+  card(s, x, 1.95, 3.8, 4.1, p.soft);
+  if (p.rec) {
+    s.addShape(pres.ShapeType.roundRect, { x: x + 2.25, y: 2.08, w: 1.4, h: 0.38, rectRadius: 0.19, fill: { color: GREEN }, line: { type: "none" } });
+    s.addText("RECOMMENDED", { x: x + 2.25, y: 2.08, w: 1.4, h: 0.38, align: "center", valign: "middle", fontSize: 8.5, bold: true, color: "FFFFFF", fontFace: "Calibri", margin: 0, isTextBox: true });
+  }
+  s.addText(p.eye, { x: x + 0.25, y: 2.12, w: 2.0, h: 0.28, fontSize: 10.5, bold: true, color: p.accent, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
+  s.addText(p.title, { x: x + 0.25, y: 2.4, w: 3.3, h: 0.6, fontSize: 14.5, bold: true, color: INK, fontFace: "Cambria", valign: "top", margin: 0, isTextBox: true });
+  s.addText(p.plan, { x: x + 0.25, y: 3.0, w: 3.3, h: 0.82, fontSize: 10.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+  s.addText(p.bullets.map((t) => ({ text: t, options: { bullet: { code: p.code, indent: 14 }, color: SOFT, breakLine: true, paraSpaceAfter: 6 } })), { x: x + 0.3, y: 3.85, w: 3.25, h: 1.5, fontSize: 9.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+  s.addText(p.outcome, { x: x + 0.25, y: 5.4, w: 3.3, h: 0.5, fontSize: 11, bold: true, italic: true, color: p.accent, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+});
 
-// Path B (recommended)
-card(s, 6.76, 1.95, 5.97, 4.05, GREENSOFT);
-s.addShape(pres.ShapeType.roundRect, { x: 10.95, y: 2.12, w: 1.6, h: 0.42, rectRadius: 0.21, fill: { color: GREEN }, line: { type: "none" } });
-s.addText("RECOMMENDED", { x: 10.95, y: 2.12, w: 1.6, h: 0.42, align: "center", valign: "middle", fontSize: 10, bold: true, color: "FFFFFF", fontFace: "Calibri", margin: 0, isTextBox: true });
-s.addText("PATH B — what the research points to", { x: 7.06, y: 2.15, w: 3.8, h: 0.3, fontSize: 11, bold: true, color: GREEN, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
-s.addText("Affordable device + recurring airtime", { x: 7.06, y: 2.45, w: 5.4, h: 0.4, fontSize: 16, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
-s.addText("The plan: ride Thuraya's own Direct-to-Device; sell a cheap NTN phone + recurring airtime, with the app as the engine.", { x: 7.06, y: 2.9, w: 5.37, h: 0.55, fontSize: 11.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
-s.addText("How TSAT takes it:", { x: 7.06, y: 3.5, w: 5.37, h: 0.3, fontSize: 12, bold: true, color: GREEN, fontFace: "Calibri", isTextBox: true });
-const howTo = [
-  "Become the Thuraya D2D channel + airtime reseller first — lowest capital, recurring revenue.",
-  "Co-brand an affordable NTN device once the app's live data proves demand.",
-  "Target B2B / security first; the app drives demand, activation and retention.",
-];
-s.addText(howTo.map((t) => ({ text: t, options: { bullet: { code: "2713", indent: 16 }, color: SOFT, breakLine: true, paraSpaceAfter: 7 } })), { x: 7.11, y: 3.82, w: 5.3, h: 1.6, fontSize: 11, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
-s.addText("→  ~2,760 activations + a compounding ₦81M/yr recurring base.", { x: 7.06, y: 5.55, w: 5.37, h: 0.35, fontSize: 12, bold: true, italic: true, color: GREEN, fontFace: "Calibri", margin: 0, isTextBox: true });
-
-// honest bottom line
-s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 6.15, w: 12.13, h: 0.72, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
-s.addText([{ text: "The honest bottom line:  ", options: { bold: true, color: "FFFFFF" } }, { text: "Path A isn't a failure of effort — it's a good product caught by a shifting market. Path B uses the same product family and the same app, pointed where the market is heading.", options: { color: "DFF1F3" } }], { x: 0.95, y: 6.15, w: 11.4, h: 0.72, valign: "middle", align: "left", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 6.2, w: 12.13, h: 0.72, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
+s.addText([{ text: "The honest read:  ", options: { bold: true, color: "FFFFFF" } }, { text: "the app alone isn't enough (Path 1); fixing bottlenecks helps but stays bounded (Path 2); only the full pivot (Path 3) builds a recurring, compounding business before the market commoditises.", options: { color: "DFF1F3" } }], { x: 0.95, y: 6.2, w: 11.4, h: 0.72, valign: "middle", align: "left", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
 
 // ===== 17. THE DECISION / CLOSE =====
 s = pres.addSlide({ masterName: "DARK" });
