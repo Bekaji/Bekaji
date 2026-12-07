@@ -96,6 +96,25 @@ Because the price objection largely disappears, lead→activation conversion ris
 
 > **The honest point:** the pivot doesn't just raise the number — it changes its *quality*. 1,054 one-off premium sales vs. ~2,760 activations feeding a **recurring subscriber base** worth ~₦81M/year run-rate and growing. The app's value is far higher against the affordable-device model than the premium one.
 
+### 4d. Profit — and why the pivot wins on it
+
+This is the part that matters most, and it's counter-intuitive, so here it is straight.
+
+| Year 1 (illustrative) | No pivot (premium) | Pivot (device + airtime) |
+|---|---:|---:|
+| Margin per unit | ~₦100,000 (one-off) | ~₦30,000 device + ~₦1,200/subscriber/month airtime |
+| Year-1 gross profit | **~₦105M** | **~₦98M** |
+| Recurring profit run-rate (month 12) | **~₦0** | **~₦32M / year, growing** |
+| Nature | one-off, in a **shrinking** market | **recurring, compounding** |
+
+**On year-1 gross profit the two look similar** — and an honest brief says so rather than pretending the pivot wins everywhere. The difference is *durability*:
+
+- **Premium profit is one-off.** Every naira of profit requires a brand-new ₦2M sale, into a market that price, use-case and Starlink D2C are all shrinking. Year 2 starts from zero against a harder market.
+- **Pivot profit recurs and compounds.** Each cheap-device sale may be near break-even, but it creates a **subscriber paying high-margin airtime every month for years.** Year 2 starts from a **paying base of ~2,257 subscribers**, not zero — and acquisition cost is already spent. Profit grows as the base grows.
+- **Assumptions are illustrative** (device margin ₦30k, airtime margin ~40% of ₦3,000/month) and must be confirmed with the Thuraya D2D commercial terms and the device price. The *shape* of the conclusion — one-off vs. compounding — holds regardless of the exact figures.
+
+**Why this is the right call:** TSAT isn't choosing a bigger year-1 number; it's choosing a **business that still exists and grows in year 2 and 3**, instead of a declining series of one-off hardware sales.
+
 ---
 
 ## 5. What's inside vs outside the app's control
