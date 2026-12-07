@@ -305,6 +305,35 @@ asmp.forEach((a) => {
   mx += mw + 0.28;
 });
 
+// ===== 13B. CHOOSE YOUR SCOPE (two packages) =====
+s = pres.addSlide({ masterName: "CONTENT" });
+s.addText("Choose your scope — two packages", { placeholder: "title" });
+s.addText("Both packages run the same core system. Pick the pilot that fits your budget and appetite; the other option can always be added later.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
+
+// Option A — Core Pilot (under N30M)
+card(s, 0.6, 1.98, 5.97, 4.25);
+s.addText("OPTION A · UNDER ₦30M", { x: 0.9, y: 2.18, w: 5.4, h: 0.3, fontSize: 11, bold: true, color: GREEN, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
+s.addText("Core Pilot", { x: 0.9, y: 2.48, w: 5.4, h: 0.5, fontSize: 20, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
+s.addShape(pres.ShapeType.roundRect, { x: 0.9, y: 3.08, w: 5.37, h: 0.62, rectRadius: 0.1, fill: { color: GREENSOFT }, line: { type: "none" } });
+s.addText([{ text: "$18,900", options: { bold: true, fontSize: 20, color: GREEN, fontFace: "Cambria" } }, { text: "    ·    ₦29.3M", options: { fontSize: 14, color: SOFT } }], { x: 1.1, y: 3.08, w: 5.0, h: 0.62, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText("Includes:", { x: 0.9, y: 3.88, w: 5.4, h: 0.3, fontSize: 12.5, bold: true, color: NAVY, fontFace: "Calibri", isTextBox: true });
+const incA = ["WhatsApp Sales Assistant (EN / Hausa)", "Executive App — briefings, KPIs, Q&A", "Visibility Assistant (content + monitoring)", "CRM + shared data layer · NDPR review", "Live pilot across Abuja & Kano"];
+s.addText(incA.map((t) => ({ text: t, options: { bullet: { code: "2713", indent: 16 }, color: INK, breakLine: true, paraSpaceAfter: 6 } })), { x: 0.95, y: 4.2, w: 5.3, h: 1.5, fontSize: 11.5, color: INK, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("Best if: you want to launch lean and prove it first.", { x: 0.9, y: 5.78, w: 5.37, h: 0.35, fontSize: 11.5, italic: true, color: GREEN, fontFace: "Calibri", margin: 0, isTextBox: true });
+
+// Option B — Core + Social Manager
+card(s, 6.76, 1.98, 5.97, 4.25);
+s.addText("OPTION B · FULL", { x: 7.06, y: 2.18, w: 5.4, h: 0.3, fontSize: 11, bold: true, color: AMBER, charSpacing: 1, fontFace: "Calibri", isTextBox: true });
+s.addText("Core + Social Manager", { x: 7.06, y: 2.48, w: 5.4, h: 0.5, fontSize: 20, bold: true, color: INK, fontFace: "Cambria", isTextBox: true });
+s.addShape(pres.ShapeType.roundRect, { x: 7.06, y: 3.08, w: 5.37, h: 0.62, rectRadius: 0.1, fill: { color: AMBERSOFT }, line: { type: "none" } });
+s.addText([{ text: "$23,400", options: { bold: true, fontSize: 20, color: "9A5E12", fontFace: "Cambria" } }, { text: "    ·    ₦36.27M", options: { fontSize: 14, color: SOFT } }], { x: 7.26, y: 3.08, w: 5.0, h: 0.62, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText("Everything in Core, plus:", { x: 7.06, y: 3.88, w: 5.4, h: 0.3, fontSize: 12.5, bold: true, color: NAVY, fontFace: "Calibri", isTextBox: true });
+const incB = ["Meta social manager (Facebook & Instagram)", "Scheduling + brand-safe trend filter", "5-hour human approval gate", "DM auto-replies → route to a human agent"];
+s.addText(incB.map((t) => ({ text: t, options: { bullet: { code: "2713", indent: 16 }, color: INK, breakLine: true, paraSpaceAfter: 6 } })), { x: 7.11, y: 4.2, w: 5.3, h: 1.5, fontSize: 11.5, color: INK, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+s.addText("Best if: you want automated, safe social presence from day one.", { x: 7.06, y: 5.78, w: 5.37, h: 0.35, fontSize: 11.5, italic: true, color: "9A5E12", fontFace: "Calibri", margin: 0, isTextBox: true });
+
+s.addText("Either way — LinkedIn & X social and the affordable-device + airtime pivot are later phases, budgeted separately.", { x: 0.6, y: 6.5, w: 12.13, h: 0.35, align: "center", fontSize: 11.5, italic: true, color: FAINT, fontFace: "Calibri", isTextBox: true });
+
 // ===== 14. BUILD COST DETAIL =====
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("Where the build budget goes", { placeholder: "title" });
