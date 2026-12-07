@@ -134,8 +134,8 @@ Split into what TSAT pays **the developer** (to build, survey and run the system
 |---|---:|---:|
 | Primary market field survey (Abuja + Kano, n=1,000) | 4,500 | 6,975,000 |
 | AI Assistant build (incl. Meta social manager, 680h) | 16,800 | 26,040,000 |
-| Professional & administrative fees | 3,500 | 5,425,000 |
-| **Subtotal A** | **24,800** | **38,440,000** |
+| Professional & administrative fees (incl. market research & strategy findings, $1,000) | 4,500 | 6,975,000 |
+| **Subtotal A** | **25,800** | **39,990,000** |
 
 ### Part B — Year-1 running (system services)
 
@@ -144,7 +144,7 @@ Split into what TSAT pays **the developer** (to build, survey and run the system
 | Claude AI, hosting, WhatsApp API, CRM, image moderation | 2,100 | 3,255,000 |
 | **Subtotal B** | **2,100** | **3,255,000** |
 
-**Developer total (A + B): $26,900 (₦41,695,000)**
+**Developer total (A + B): $27,900 (₦43,245,000)**
 
 ### Part C — Year-1 media budget (TSAT-funded — drives Section 4's results)
 
@@ -158,18 +158,18 @@ Split into what TSAT pays **the developer** (to build, survey and run the system
 
 | Bucket | USD ($) | Naira (₦) |
 |---|---:|---:|
-| A — Project fees | 24,800 | 38,440,000 |
+| A — Project fees | 25,800 | 39,990,000 |
 | B — Running | 2,100 | 3,255,000 |
 | C — Media | 26,340 | 40,825,000 |
-| **TOTAL (Year 1)** | **≈ 53,200** | **≈ 82,520,000** |
+| **TOTAL (Year 1)** | **≈ 54,200** | **≈ 84,070,000** |
 
 ### Leaner options (same system, smaller first step)
 
 | Option | What changes | Developer cost | Notes |
 |---|---|---:|---|
-| **Full (above)** | Survey + social manager + full media | $26,900 + media | Accurate numbers + full capability |
-| **No survey** | Use the desk model, validate live | $22,400 | Save $4,500; refine targets from live data |
-| **No social manager** | Defer Meta module to Phase 2 | $17,900 | Save $4,500 build; add later |
+| **Full (above)** | Survey + social manager + full media | $27,900 + media | Accurate numbers + full capability |
+| **No survey** | Use the desk model, validate live | $23,400 | Save $4,500; refine targets from live data |
+| **No social manager** | Defer Meta module to Phase 2 | $18,900 | Save $4,500 build; add later |
 | **System only, lean** | No survey, no social manager | $13,400 build + running | Core WhatsApp sales + exec app |
 
 > Media spend scales with ambition — halve it and leads/sales roughly halve. The **system** cost is fixed; the **media** is the growth dial TSAT controls month to month.

@@ -60,8 +60,8 @@ s.addShape(pres.ShapeType.chevron, { x: 0.93, y: 0.9, w: 0.36, h: 0.32, fill: { 
 s.addText("TSAT COMMUNICATIONS LTD", { x: 1.62, y: 0.78, w: 9, h: 0.3, fontSize: 12, bold: true, color: "7FC3CE", charSpacing: 2, fontFace: "Calibri", isTextBox: true });
 s.addText("A proposal by Alpha Tek Ltd & Triceps Tech Ltd  ·  December 2026", { x: 1.62, y: 1.08, w: 10, h: 0.3, fontSize: 11, color: "9FC9CF", fontFace: "Calibri", isTextBox: true });
 s.addText("Selling the Sky Phone\n— the system & the strategy", { placeholder: "title" });
-s.addText("An AI sales, social and reporting assistant for TSAT — plus the market strategy that makes it actually sell.", { placeholder: "body" });
-const kc = [["$22,400", "all-in pilot"], ["~2,760", "activations, year 1"], ["~₦81M", "recurring run-rate"]];
+s.addText("An AI sales, social and reporting assistant for TSAT — plus a market strategy revised after in-depth research into why the Sky Phone isn't selling.", { placeholder: "body" });
+const kc = [["$23,400", "all-in pilot"], ["~2,760", "activations, year 1"], ["~₦81M", "recurring run-rate"]];
 let kx = 0.8;
 kc.forEach((k) => {
   s.addShape(pres.ShapeType.roundRect, { x: kx, y: 5.95, w: 3.7, h: 1.0, rectRadius: 0.12, fill: { color: "0F4A54" }, line: { color: "15707F", width: 1 } });
@@ -69,6 +69,29 @@ kc.forEach((k) => {
   s.addText(k[1], { x: kx + 0.27, y: 6.56, w: 3.3, h: 0.35, fontSize: 11.5, color: "BFE0E4", fontFace: "Calibri", margin: 0, isTextBox: true });
   kx += 3.9;
 });
+
+// ===== 1B. WHAT THE RESEARCH FOUND (why this proposal changed) =====
+s = pres.addSlide({ masterName: "CONTENT" });
+s.addText("Why this proposal changed — what the research found", { placeholder: "title" });
+s.addText("Since the first draft, in-depth market research (November–December 2026) uncovered new facts that reframe the whole plan. This proposal reflects those findings.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 15, color: SOFT, fontFace: "Calibri", isTextBox: true });
+const finds = [
+  ["Satellite is going mainstream — on normal phones", "Starlink Direct-to-Cell (via Airtel) and Thuraya's own Space42/Skylo Direct-to-Device both arrive in 2026, working on standard phones. The dedicated premium handset is being bypassed."],
+  ["Price is the real blocker — not awareness", "The Sky Phone is ₦1–2M + ~$58/mo airtime, in a market where 80% of devices sold in Africa cost under $200."],
+  ["A sub-$200 satellite phone is actually viable", "Not a dedicated voice phone, but an affordable NTN smartphone — and Thuraya's own Direct-to-Device already runs on standard Android today."],
+  ["So the opportunity is the channel, not the handset", "Affordable device + recurring airtime subscriptions, with this AI app as the demand-and-retention engine."],
+];
+finds.forEach((f, i) => {
+  const col = i % 2, row = Math.floor(i / 2);
+  const w = 5.97, h = 1.6;
+  const x = 0.6 + col * (w + 0.19), y = 2.0 + row * (h + 0.16);
+  card(s, x, y, w, h);
+  badge(s, x + 0.28, y + 0.3, 0.6, i < 2 ? AMBERSOFT : TEALSOFT, (i + 1).toString(), i < 2 ? AMBER : TEAL_D);
+  s.addText(f[0], { x: x + 1.05, y: y + 0.26, w: w - 1.3, h: 0.55, fontSize: 14, bold: true, color: INK, fontFace: "Cambria", valign: "middle", margin: 0, isTextBox: true });
+  s.addText(f[1], { x: x + 1.05, y: y + 0.82, w: w - 1.3, h: 0.7, fontSize: 11.5, color: SOFT, fontFace: "Calibri", valign: "top", margin: 0, isTextBox: true });
+});
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.5, w: 12.13, h: 0.88, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
+s.addText([{ text: "The shift this forced:  ", options: { bold: true, color: "FFFFFF" } }, { text: "from selling one premium phone to selling an affordable device + recurring airtime — driven by the app. The rest of this deck follows from that.", options: { color: "DFF1F3" } }], { x: 0.95, y: 5.5, w: 11.4, h: 0.88, valign: "middle", align: "left", fontSize: 12.5, fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText("Based on research, Nov–Dec 2026 · sources: NCC · DataReportal · Space42 / Skylo · Airtel / SpaceX · Thuraya listings.", { x: 0.6, y: 6.5, w: 12.1, h: 0.3, fontSize: 9.5, italic: true, color: FAINT, fontFace: "Calibri", isTextBox: true });
 
 // ===== 2. OPPORTUNITY =====
 s = pres.addSlide({ masterName: "CONTENT" });
@@ -261,7 +284,7 @@ phases.forEach((p, i) => {
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("The investment at a glance", { placeholder: "title" });
 s.addText("A complete, all-in figure for the pilot, including the Meta social media manager. The social module can be deferred to Phase 2 if TSAT prefers to start leaner.", { x: 0.6, y: 1.32, w: 12.1, h: 0.5, fontSize: 14.5, color: SOFT, fontFace: "Calibri", isTextBox: true });
-const big = [["$16,800", "₦26.04M", "One-time build", TEAL], ["$2,100", "₦3.26M", "Year-1 running", NAVY], ["$3,500", "₦5.43M", "Professional & admin", AMBER], ["$22,400", "₦34.72M", "Grand total (all-in)", GREEN]];
+const big = [["$16,800", "₦26.04M", "One-time build", TEAL], ["$2,100", "₦3.26M", "Year-1 running", NAVY], ["$4,500", "₦6.98M", "Professional & admin", AMBER], ["$23,400", "₦36.27M", "Grand total (all-in)", GREEN]];
 let bx = 0.6; const bw = 2.95;
 big.forEach((b, i) => {
   const emph = i === 3;
@@ -273,7 +296,7 @@ big.forEach((b, i) => {
 });
 card(s, 0.6, 4.6, 12.13, 1.85, MIST);
 s.addText("Planning assumptions", { x: 0.95, y: 4.8, w: 11, h: 0.4, fontSize: 15, bold: true, color: NAVY, fontFace: "Cambria", isTextBox: true });
-const asmp = [["Blended build rate", "$25 / hour — experienced local developer. The single biggest lever on the total."], ["Exchange rate", "₦1,550 = $1 (2026). Figures move with the rate."], ["Social manager = the increase", "The Meta module adds $4,000 build + $500/yr. Remove it and defer to Phase 2 → $17,900 all-in."]];
+const asmp = [["Blended build rate", "$25 / hour — experienced local developer. The single biggest lever on the total."], ["Exchange rate", "₦1,550 = $1 (2026). Figures move with the rate."], ["Social manager = the increase", "The Meta module adds $4,000 build + $500/yr. Remove it and defer to Phase 2 → $18,900 all-in."]];
 let mx = 0.95; const mw = 3.75;
 asmp.forEach((a) => {
   s.addText(a[0], { x: mx, y: 5.3, w: mw, h: 0.35, fontSize: 12.5, bold: true, color: INK, fontFace: "Calibri", margin: 0, isTextBox: true });
@@ -307,15 +330,15 @@ const rt = [[th("Year-1 running"), th("USD", "right"), th("Naira (₦)", "right"
 runRows.forEach((r, i) => rt.push([td(r[0], "left", i), td("$" + r[1].toLocaleString(), "right", i), td("₦" + r[2].toLocaleString(), "right", i)]));
 rt.push([tsub("Running subtotal"), tsub("$2,100", "right"), tsub("₦3,255,000", "right")]);
 s.addTable(rt, { x: 0.6, y: 2.2, w: 5.9, colW: [3.3, 1.2, 1.4], rowH: 0.4, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
-const proRows = [["Project management & professional services", 1800, 2790000], ["Staff training & handover", 800, 1240000], ["Legal, NDPR compliance & documentation", 500, 775000], ["Administrative & contingency", 400, 620000]];
+const proRows = [["Project management & professional services", 1800, 2790000], ["Market research & strategy findings", 1000, 1550000], ["Staff training & handover", 800, 1240000], ["Legal, NDPR compliance & documentation", 500, 775000], ["Administrative & contingency", 400, 620000]];
 const pt = [[th("Professional & admin fees"), th("USD", "right"), th("Naira (₦)", "right")]];
 proRows.forEach((r, i) => pt.push([td(r[0], "left", i), td("$" + r[1].toLocaleString(), "right", i), td("₦" + r[2].toLocaleString(), "right", i)]));
-pt.push([tsub("Professional subtotal"), tsub("$3,500", "right"), tsub("₦5,425,000", "right")]);
+pt.push([tsub("Professional subtotal"), tsub("$4,500", "right"), tsub("₦6,975,000", "right")]);
 s.addTable(pt, { x: 6.75, y: 2.2, w: 5.98, colW: [3.38, 1.2, 1.4], rowH: 0.4, border: { type: "solid", color: LINE, pt: 1 }, valign: "middle" });
 s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 5.55, w: 12.13, h: 1.0, rectRadius: 0.1, fill: { color: TEAL_DARK }, line: { type: "none" } });
-s.addText([{ text: "Grand total   ", options: { fontSize: 17, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "$22,400", options: { fontSize: 24, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "   ≈ ₦34,720,000", options: { fontSize: 14, color: "BFE0E4" } }], { x: 0.95, y: 5.55, w: 8.0, h: 1.0, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText([{ text: "Grand total   ", options: { fontSize: 17, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "$23,400", options: { fontSize: 24, bold: true, color: "FFFFFF", fontFace: "Cambria" } }, { text: "   ≈ ₦36,270,000", options: { fontSize: 14, color: "BFE0E4" } }], { x: 0.95, y: 5.55, w: 8.0, h: 1.0, valign: "middle", align: "left", fontFace: "Calibri", margin: 0, isTextBox: true });
 s.addShape(pres.ShapeType.roundRect, { x: 8.7, y: 5.78, w: 3.8, h: 0.55, rectRadius: 0.1, fill: { color: "0F4A54" }, line: { type: "none" } });
-s.addText([{ text: "Without social manager → ", options: { color: "BFE0E4" } }, { text: "$17,900", options: { color: "FFFFFF", bold: true } }], { x: 8.7, y: 5.78, w: 3.8, h: 0.55, align: "center", valign: "middle", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
+s.addText([{ text: "Without social manager → ", options: { color: "BFE0E4" } }, { text: "$18,900", options: { color: "FFFFFF", bold: true } }], { x: 8.7, y: 5.78, w: 3.8, h: 0.55, align: "center", valign: "middle", fontSize: 11.5, fontFace: "Calibri", margin: 0, isTextBox: true });
 
 // ===== 16. THE SALES COUNT & PROFIT =====
 s = pres.addSlide({ masterName: "CONTENT" });
@@ -343,7 +366,7 @@ s.addText([{ text: "Why the pivot wins on profit:  ", options: { bold: true, col
 s = pres.addSlide({ masterName: "DARK" });
 s.addText("The decision", { x: 0.75, y: 0.85, w: 11.8, h: 1.0, fontSize: 38, bold: true, color: "FFFFFF", fontFace: "Cambria", isTextBox: true });
 s.addText("Five moves — lowest-risk first — inside a closing 2026–2027 window.", { x: 0.8, y: 1.8, w: 11.6, h: 0.5, fontSize: 16, color: "BFE0E4", fontFace: "Calibri", isTextBox: true });
-const ns = [["1", "Approve the budget", "$22,400 all-in pilot ($17,900 without the social manager)."], ["2", "Approve the pivot", "Affordable device + recurring airtime, B2B-first."], ["3", "Open Thuraya D2D", "Lowest-risk entry: reseller + airtime, little capital."], ["4", "Commission survey", "$4,500 — confirm willingness-to-pay & airtime price."], ["5", "Build within the window", "Before satellite-on-normal-phones commoditises."]];
+const ns = [["1", "Approve the budget", "$23,400 all-in pilot ($18,900 without the social manager)."], ["2", "Approve the pivot", "Affordable device + recurring airtime, B2B-first."], ["3", "Open Thuraya D2D", "Lowest-risk entry: reseller + airtime, little capital."], ["4", "Commission survey", "$4,500 — confirm willingness-to-pay & airtime price."], ["5", "Build within the window", "Before satellite-on-normal-phones commoditises."]];
 let nx = 0.8; const nw = 2.35;
 ns.forEach((n) => {
   s.addShape(pres.ShapeType.roundRect, { x: nx, y: 2.7, w: nw, h: 3.1, rectRadius: 0.1, fill: { color: "0F4A54" }, line: { color: "15707F", width: 1 } });

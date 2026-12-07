@@ -218,10 +218,10 @@ Each platform has its own rules, and automation is not equal across them — the
 |---|---:|---:|
 | One-time build (core $12,800 + Meta module $4,000) | 16,800 | 26,040,000 |
 | Year-1 running (core $1,600 + Meta $500) | 2,100 | 3,255,000 |
-| Professional & administrative fees | 3,500 | 5,425,000 |
-| **Revised grand total (all-in)** | **22,400** | **34,720,000** |
+| Professional & administrative fees | 4,500 | 6,975,000 |
+| **Revised grand total (all-in)** | **23,400** | **36,270,000** |
 
-**The social manager is the increase — and it is removable.** The Meta module adds **$4,000 build + $500/yr**; it is what takes the pilot above the earlier figure. If TSAT prefers to start leaner, the module can be **removed and deferred to a Phase 2 review update**, bringing the pilot to **$17,900 (₦27,745,000)** — core build $12,800 + running $1,600 + professional $3,500. Professional & administrative fees were also trimmed from $5,000 to **$3,500** to keep the all-in figure tight.
+**The social manager is the increase — and it is removable.** The Meta module adds **$4,000 build + $500/yr**; it is what takes the pilot above the earlier figure. If TSAT prefers to start leaner, the module can be **removed and deferred to a Phase 2 review update**, bringing the pilot to **$18,900 (₦29,295,000)** — core build $12,800 + running $1,600 + professional $4,500. Professional & administrative fees were trimmed from $5,000 to $3,500, then a **$1,000 market-research & strategy findings fee** was added, bringing that line to **$4,500**.
 
 **Later phase (LinkedIn + X):** adds roughly **$5,000 build + $1,000/yr** (X requires a paid API tier; LinkedIn forwards DMs to the Comms Manager rather than auto-replying) — budgeted separately when TSAT is ready to extend.
 

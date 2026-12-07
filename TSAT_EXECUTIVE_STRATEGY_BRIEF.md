@@ -136,7 +136,7 @@ This is the part that matters most, and it's counter-intuitive, so here it is st
 1. **Approve the pivot in principle** — affordable satellite device + recurring airtime, B2B-first.
 2. **Open the Thuraya/Space42 D2D channel conversation** (lowest-risk entry: reseller/airtime).
 3. **Commission the primary survey** ($4,500) to confirm willingness-to-pay and the airtime price point before committing capital.
-4. **Build the app** as the demand + subscription engine ($17,900–$22,400 system; see `TSAT_MARKET_SURVEY_AND_FINAL_COSTING.md`).
+4. **Build the app** as the demand + subscription engine ($18,900–$23,400 system; see `TSAT_MARKET_SURVEY_AND_FINAL_COSTING.md`).
 5. **Move within the 2026–2027 window**, before satellite-on-normal-phones fully commoditises.
 
 ---
